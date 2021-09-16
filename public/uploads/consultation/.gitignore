@@ -1,0 +1,6 @@
+*
+!.gitkeep
+!.gitignore
+.env
+.env.*
+!.env.sample
